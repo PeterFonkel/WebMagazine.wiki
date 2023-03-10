@@ -1,7 +1,7 @@
 # Web Magazine
 Wiki del proyecto de Web Magazine con venta de contenidos.
 
-## Proyecto
+# Proyecto
 
 - [1. Estudio de la situación inicial](Estudio-de-la-situación-inicial)
 - [2. Estudio de viabilidad del sistema (EVS)](Estudio-de-viabilidad-del-sistema)
