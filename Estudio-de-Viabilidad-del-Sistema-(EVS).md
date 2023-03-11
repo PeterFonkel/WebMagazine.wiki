@@ -8,8 +8,7 @@
 | 04         |       2       | Implementación de pagos por suscripción       |         |    ✅     |
 | 05         |       3       | Implementación de donativos por "like"                   |      |   Cliente          |
 | 06         |       2       | Login con email y contraseña                                |         |   Eq. Desarrollo         |
-| 07         |       2       | Gest
-ión de permisos con roles (usuario y administrador)     |   ✅   |   Eq. Desarrollo          |
+| 07         |       2       | Gestión de permisos con roles (usuario y administrador)     |   ✅   |   Eq. Desarrollo          |
 | 08         |       1       | Accesible vía web sin instalación de aplicaciones de escritorio     |   ✅   |   Cliente          |
 | 09         |       2       | Clasificación de publicaciones en "libres" y "de pago"     |   ✅   |   Cliente          |
 
