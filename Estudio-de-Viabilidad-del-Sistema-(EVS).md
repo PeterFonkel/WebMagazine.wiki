@@ -18,8 +18,6 @@
 
 #### 2. Aplicación de desarrollo propio (API REST HATEOAS)
 
-#### 3. Aplicación de desarrollo propio (FRONT + BBDD)
-
 ### Cumplimiento de requisitos
 
 | **Numero** | **Prioridad** | **Descripción**                                                                  | **WORDPRESS** | **APP PROPIA** |       
