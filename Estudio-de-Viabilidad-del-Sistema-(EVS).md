@@ -5,7 +5,7 @@
 | 01         |       1       | CRUD de publicaciones (administrador)           |   ✅    |   Cliente          |
 | 02         |       1       | Read de publicaciones (usuario)                                  |   ✅    |   Cliente          |
 | 03         |       1       | Frontend web profesional y sencillo                           |   ✅       |   Cliente   |
-| 04         |       2       | Implementación de pagos por suscripción       |         |    ✅     |
+| 04         |       2       | Implementación de pagos por suscripción       |         |    ✅     |  Cliente   |
 | 05         |       3       | Implementación de donativos por "like"                   |      |   Cliente          |
 | 06         |       2       | Login con email y contraseña                                |         |   Eq. Desarrollo         |
 | 07         |       2       | Gestión de permisos con roles (usuario y administrador)     |   ✅   |   Eq. Desarrollo          |
