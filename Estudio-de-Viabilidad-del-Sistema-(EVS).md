@@ -11,7 +11,7 @@
 | 07         |       2       | Gestión de permisos con roles (usuario y administrador)     |   ✅   |   Eq. Desarrollo          |
 | 08         |       1       | Accesible vía web sin instalación de aplicaciones de escritorio     |   ✅   |   Cliente          |
 | 09         |       2       | Clasificación de publicaciones en "libres" y "de pago"     |   ✅   |   Cliente          |
-
+| 10         |       3       | Contenidos personalizados en función de gustos del usuario     |   ✅   |   Cliente          |
 ### Alternativas
 
 #### 1. Wordpress
