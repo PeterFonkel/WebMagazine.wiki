@@ -21,7 +21,7 @@
 ### Cumplimiento de requisitos
 
 | **Numero** | **Prioridad** | **Descripción**                                                                  | **WORDPRESS** | **APP PROPIA** |       
-|------------|---------------|----------------------------------------------------------------------------------|---------|--------------------|
+|------------|---------------|----------------------------------------------------------------------------------|---------------|----------------|
 | 01         |       1       | CRUD de publicaciones (administrador)                                            |      ✅       |       ✅      |
 | 02         |       1       | Read de publicaciones (usuario sin suscripción)                                  |      ✅       |       ✅      |
 | 03         |       1       | Frontend web profesional, con buena usabilidad y enlace a RRSS.                  |      ❓       |       ✅      |
