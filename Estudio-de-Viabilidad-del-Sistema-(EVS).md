@@ -1,4 +1,4 @@
- ### Requisitos
+ ### 1.Requisitos
 
 | **Numero** | **Prioridad** | **Descripción**                                                                  | **MVP** | **Fuente**         |
 |------------|---------------|----------------------------------------------------------------------------------|---------|--------------------|
@@ -12,13 +12,13 @@
 | 08         |       1       | Accesible vía web sin instalación de aplicaciones de escritorio.                 |   ✅    |   Cliente          |
 | 09         |       2       | Clasificación de publicaciones en "libres" y "de pago".                          |   ✅    |   Cliente          |
 | 10         |       3       | Contenidos personalizados en función de gustos del usuario                       |          |   Cliente          |
-### Alternativas
+### 2.Alternativas
 
-#### 1. Wordpress
+#### 2.a. Wordpress
 
-#### 2. Aplicación de desarrollo propio (API REST HATEOAS)
+#### 2.b. Aplicación de desarrollo propio (API REST HATEOAS)
 
-### Cumplimiento de requisitos
+### 3.Cumplimiento de requisitos
 
 | **Numero** | **Prioridad** | **Descripción**                                                                  | **WORDPRESS** | **APP PROPIA** |       
 |------------|---------------|----------------------------------------------------------------------------------|---------------|----------------|
@@ -36,7 +36,7 @@
     * ❓ Cumplimiento parcial del requisito.
     * ✅ Cumplimiento total del requisito.
 
-### Matriz de decisión
+### 4.Matriz de decisión
 
 | ALTERNATIVA  | USABILIDAD | PLANIFICACIÓN | RIESGOS | REQUISITOS | ESCALABILIDAD | MANTENIMIENTO | PUNTUACIÓN PONDERADA |
 |--------------|------------|---------------|---------|------------|---------------|---------------|----------------------|
@@ -45,6 +45,6 @@
 | APP PROPIA   | 10         | 6             | 7       | 10         | 8             | 6             | 8                    |
 
 
-### Reunión EVS
+### 5.Reunión EVS
 
 Aprobada la alternativa de desarrollo propio de una APP WEB.
