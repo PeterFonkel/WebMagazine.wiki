@@ -3,7 +3,7 @@ Wiki del proyecto de Web Magazine con venta de contenidos.
 
 # Proyecto
 
-- [1. Estudio de la situación inicial](Estudio-de-la-situación-inicial)
+- [1. Estudio de la situación inicial](1.Estudio-de-la-situación-inicial)
 - [2. Estudio de viabilidad del sistema (EVS)](Estudio-de-Viabilidad-del-Sistema-(EVS))
 - [3. Especificación de requisitos del sistema (ERS)](Especificación-de-requisitos-del-sistema)
 - [4. Sprint 1 - Publicación de artículos](Sprint-1)
