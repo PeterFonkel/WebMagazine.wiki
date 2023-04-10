@@ -10,5 +10,5 @@ Wiki del proyecto de Web Magazine con venta de contenidos.
 - [5. SPRINT 2 - Archivos multimedia en Newsletter y fotografías en Ecommerce](5.Sprint-2)
 - [6. Sprint 3 - Seguridad y gestión de roles](6.Sprint-3)
 - [7. Sprint 4 - Implementación de pagos](7.Sprint-4)
-- [8. Sprint 5 - Mejora de estética y usabilidad(8.Sprint-5)
+- [8. Sprint 5 - Mejora de estética y usabilidad](8.Sprint-5)
 - [9. Sprint 6 - Contenido personalizado por gustos del usuario](9.Sprint-6)
